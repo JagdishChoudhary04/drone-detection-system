@@ -1,0 +1,10 @@
+names:
+- AirPlane
+- Drone
+- Helicopter
+- Bird
+nc: 4
+path: d:\Web Dev\Yolo Project\dataset_combined
+test: test/images
+train: train/images
+val: val/images
